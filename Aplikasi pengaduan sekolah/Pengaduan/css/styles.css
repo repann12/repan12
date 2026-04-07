@@ -1,0 +1,144 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #eef2f7, #dfe9f3);
+    padding: 20px;
+    color: #333;
+}
+
+/* TITLE */
+h2 {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* LINK */
+a {
+    text-decoration: none;
+    margin-right: 10px;
+    color: #007bff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* FORM */
+form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    width: 400px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+    animation: fadeIn 0.5s ease;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.2);
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    background: linear-gradient(135deg, #28a745, #34d058);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #218838, #2ecc71);
+    transform: translateY(-2px);
+}
+
+/* TABLE */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: linear-gradient(135deg, #007bff, #339af0);
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background: #f9fbfd;
+}
+
+tr:hover {
+    background: #eef6ff;
+    transition: 0.2s;
+}
+
+/* BADGE */
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.menunggu {
+    background: linear-gradient(135deg, #ff9800, #ffb74d);
+}
+
+.proses {
+    background: linear-gradient(135deg, #007bff, #4dabf7);
+}
+
+.selesai {
+    background: linear-gradient(135deg, #28a745, #51cf66);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
