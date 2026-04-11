@@ -1,0 +1,12 @@
+CREATE DATABASE db_perpustakaan;
+USE db_perpustakaan;
+
+CREATE TABLE user (
+    id_user INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50),
+    password VARCHAR(50),
+    role ENUM('admin','user')
+);
+INSERT INTO user VALUES
+(1, 'joko', '123', 'admin'),
+(2, 'jumali', '123', 'user');
