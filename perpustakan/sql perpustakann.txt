@@ -1,0 +1,34 @@
+CREATE DATABASE db_perpustakaan;
+USE db_perpustakaan;
+
+-- =====================
+-- TABEL BUKU
+-- =====================
+CREATE TABLE buku (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    judul VARCHAR(100) NOT NULL,
+    penulis VARCHAR(100) NOT NULL,
+    tahun INT NOT NULL
+);
+
+-- =====================
+-- TABEL ANGGOTA
+-- =====================
+CREATE TABLE anggota (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    kelas VARCHAR(50) NOT NULL
+);
+
+-- =====================
+-- TABEL PEMINJAMAN
+-- =====================
+CREATE TABLE peminjaman (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    id_buku INT,
+    id_anggota INT,
+    tanggal_pinjam DATE,
+
+    FOREIGN KEY (id_buku) REFERENCES buku(id),
+    FOREIGN KEY (id_anggota) REFERENCES anggota(id)
+);
